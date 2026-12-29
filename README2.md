@@ -54,9 +54,9 @@ I am a 17-year-old Computer Science & Artificial Intelligence student at **Anand
 ---
 
 ### 📫 Connect With Me
-- **GitHub:** [github.com/your-username](https://github.com/your-username) *(Update with your username)*
-- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile) *(Update with your link)*
-- **Email:** your.email@example.com *(Update with your email)*
+- **GitHub:** [github.com/your-username](https://github.com/Piyush-yadav001) *
+- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/piyush-yadav-1893b4367) * 
+- **Email:** (piyushyadavofficial2025@gmail.com) *
 
 ---
 ⭐️ *"Consistent discipline and deep focus turn ambitious ideas into reality."*
